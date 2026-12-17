@@ -1,0 +1,34 @@
+# 编译产物
+*.o
+*.d
+*.a
+*.so
+*.elf
+*.bin
+*.hex
+*.map
+*.out
+
+# 可执行文件
+app
+demo
+
+# 构建目录
+build/
+
+# 实验生成文件
+/05-incremental-build/target.txt
+/08-phony/clean
+
+# IDE 配置
+.vscode/
+.idea/
+
+# 临时文件
+*.swp
+*.tmp
+*~
+
+# 系统文件
+.DS_Store
+Thumbs.db
